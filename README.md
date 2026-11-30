@@ -127,7 +127,7 @@ The first request I sent got no reply. The network device entry had been saved w
 ### Before: the guest laptop is accepted
 
 <p align="center">
-  <img src="images/06-before-guest-accepted-terminal.png" alt="Terminal: guest laptop accepted" width="95%">
+  <img src="images/06-before-guest-accepetd-terminal.png" alt="Terminal: guest laptop accepted" width="95%">
 </p>
 <p align="center"><em>Figure 06 · <b>Before.</b> Terminal: request for MAC <code>AA-BB-CC-00-00-02</code> (the guest laptop) with Service-Type Call-Check, answered with <code>Received Access-Accept</code>. The shared secret is read into a shell variable, so it never appears in the command.</em></p>
 
