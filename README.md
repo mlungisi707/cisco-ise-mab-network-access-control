@@ -109,7 +109,7 @@
 The first request I sent got no reply. The network device entry had been saved with a mistyped IP address (I did not keep a screenshot of the wrong entry), so ISE did not recognise the sender. ISE logged exactly why.
 
 <p align="center">
-  <img src="images/05-radius-drop-unknown-device.png" alt="RADIUS drop details" width="95%">
+  <img src="images/05-radius-drop-unkown-device.png" alt="RADIUS drop details" width="95%">
 </p>
 <p align="center"><em>Figure 05 · Event 5405 "RADIUS Request dropped", failure reason 11007 "Could not locate Network Device or AAA Client", NAS IPv4 address <code>192.168.254.11</code>. The resolution text points to Administration, Network Resources, Network Devices. After I corrected the IP (Figure 04 shows the final entry) the next request got a reply.</em></p>
 
